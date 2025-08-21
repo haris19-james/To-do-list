@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal To-Do List</title>
+  <link rel="stylesheet" href="habit.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header class="banner">
+    <h1>PERSONAL TO-DO LIST</h1>
+  </header>
+
+  <main>
+    <aside class="sidebar">
+      <h2>Quick Actions</h2>
+      <button onclick="addTask()">➕ Add Task</button>
+      <button onclick="addMeeting()">📅 Add Meeting</button>
+      <button onclick="addEmergency()">⚡ Add Emergency</button>
+
+      <h2>Legends</h2>
+      <ul>
+        <li>📌 To Do</li>
+        <li>🔄 In Progress</li>
+        <li>✅ Complete</li>
+      </ul>
+    </aside>
+
+    <section class="dashboard">
+      <h2>Metrics - Status</h2>
+      <div class="charts">
+        <div>
+          <h3>To Do</h3>
+          <canvas id="todoChart"></canvas>
+        </div>
+        <div>
+          <h3>In Progress</h3>
+          <canvas id="progressChart"></canvas>
+        </div>
+        <div>
+          <h3>Complete</h3>
+          <canvas id="completeChart"></canvas>
+        </div>
+      </div>
+
+      <h2>Task List</h2>
+      <table id="taskTable">
+        <thead>
+          <tr>
+            <th>Task</th>
+            <th>Status</th>
+            <th>Deadline</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Tasks muncul di sini -->
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="habit.js"></script>
+</body>
+</html>
